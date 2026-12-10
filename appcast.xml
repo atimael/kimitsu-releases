@@ -3,6 +3,45 @@
     <channel>
         <title>Kimitsu</title>
         <item>
+            <title>1.0.5</title>
+            <pubDate>Thu, 10 Dec 2026 21:15:19 +0100</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h2>Kimitsu 1.0.5</h2>
+<p><b>If you update from version 1.0.3 or earlier, you need a new license key.</b> A license or trial key from those versions does not work in this one. Get a free 7-day key at <a href="https://kimitsu.app/trial">kimitsu.app/trial</a>, or write to contact@kimitsu.app and we will replace your key. Your clients, sessions, and notes stay on this Mac.</p>
+<ul>
+<li>Notes are written only from what the session record holds. Planned work is kept apart from work done in the session. A section with no material says "Not addressed in session."</li>
+<li>A full session recording now gets a note. The app reads a long recording in parts.</li>
+<li>You can make your own note templates and choose what goes into each section.</li>
+<li>You can ask for a change to one section or to the whole note in your own words, compare the result with your text, and go back.</li>
+<li>A new high-quality note model replaces the old one. Download it once in Settings, Note engine (5.2 GB). It gives the best notes.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu-1.0.5.zip" length="15490937" type="application/octet-stream" sparkle:edSignature="hj9SVH0a51VHperf4YarkqfDGzU3ShGbS8Sblvo0DzZaknKNP2rBkIBb5+JfQ2uG+e9qxVnM31m5bsB9Ler0CQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu6-5.delta" sparkle:deltaFrom="5" length="7528542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mo7GH4S89wl6DNaoPT+ED/pSmvOrZ0+11iJR5slS3iuUPqNIoizbZRik+7pmRS/fBfTz+FdJMePHnqQA6B3qAQ=="/>
+                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu6-4.delta" sparkle:deltaFrom="4" length="5509742" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pwdItdX3k5PXgDPler/i3RiHAB0fzOPfcnxW3GtQ/bLoD9UFDJw9gEwaibPRDuJDdfCw+p1ZobK07BxqG8JjCw=="/>
+                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu6-3.delta" sparkle:deltaFrom="3" length="5506078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X0YXGcJJRGR8SNb31nJMlsgwbo/SWve5LFRI9zDIoJkjIPnX60OhANRYQysDLy0t5p+b9mnGJyMfl1jIxQspDw=="/>
+                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu6-2.delta" sparkle:deltaFrom="2" length="5506598" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vKWtwfbY4WqbvoDJFR2iiflJpPgzE5v8whJhVEK+iQKrSjEOfO8OnRG+rhcRUJcfIEXjZcb8ep6fhsZd07ulCQ=="/>
+                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu6-1.delta" sparkle:deltaFrom="1" length="5541762" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7uWQAc//txAWebHJWp2+PxsCZhXu9G8/TD8AIoBI6Cw4zK31U+8kUOelMnFHjZAXqY6R8NJse/FYW0QriFZtCQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.0.4</title>
+            <pubDate>Sun, 06 Dec 2026 19:40:14 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu-1.0.4.zip" length="19210815" type="application/octet-stream" sparkle:edSignature="kVSX7YwSa0bdV+bp28Xswj8khJuv7B6SKhZBegjVSX9iqnIZL47rNQvWc4xnLkbEzGIjVG0NCHdib0H8wcbjAQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu5-4.delta" sparkle:deltaFrom="4" length="11719542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="oGujK65Dww0Q/tS5E/yWG6fUWj91g8Cifyc8qpCO4brO1hdO/KWKFb0Yo0NHD5PgvGzsFF5Yk98cUivObarjCg=="/>
+                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu5-3.delta" sparkle:deltaFrom="3" length="11758222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AtvcuVbfu4D2/ifPXuvKqEEJdOZUr31oVVgl0iLJ1VRBUcmZwYu15Upe3uBPEskxItZ63KPe4+YjpseWmLzhDg=="/>
+                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu5-2.delta" sparkle:deltaFrom="2" length="11761834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Ubx3nIy75GRcucajNZCNgJYMVq7TD0Q9PjUCOwjoCVu7ShLaWLjW3rbM9a1YLY1KqMW9EH8Et8+E/TSPR/k/DQ=="/>
+                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu5-1.delta" sparkle:deltaFrom="1" length="11778150" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CqdHvkKFRuze3CRTDIfL5lmLtWTysaf9U5WJDvq4aXVOQrT2NSLfHZKQUHQnLrwwypTYQoVVxqg9o8elujSHBw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.3</title>
             <pubDate>Sat, 25 Jul 2026 12:21:18 +0200</pubDate>
             <sparkle:version>4</sparkle:version>
@@ -13,29 +52,6 @@
                 <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu4-3.delta" sparkle:deltaFrom="3" length="1773114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="i6gPHLsTKnTt9vcKzBvoVJaM2iFq1vpRpnxGfkJerm3MhvaPgZ48MisBs0HBGJjvns3Ct5DgKfwlacXGnmbCBw=="/>
                 <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu4-2.delta" sparkle:deltaFrom="2" length="1771790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="r9KzmmXuxnn64kNbxSUmqqRpdhwazhoPv1qhnsopqz3e2BZCjUUFlbtQW2L8ITmDsEYY5twpCsE6hyru0kVFCg=="/>
                 <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu4-1.delta" sparkle:deltaFrom="1" length="1951114" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+lFmKwC9VtYkUg4k3JRTRyMaM9MGDNJbYmWrk+vrIOTpSXw7qfYNTKtx1FEb0Qchyo3cRk8vQzrmTXUUiUU9Bw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.2</title>
-            <pubDate>Thu, 23 Jul 2026 23:08:53 +0200</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu-1.0.2.zip" length="15831449" type="application/octet-stream" sparkle:edSignature="UtIvQbUvHj6CQgWASaxj7dfgnD5/p5ptZJMiH/n647Gz1cROFKg66XWRt0yC0HhZm6qtTotXsTXun6qTkL+qAw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu3-2.delta" sparkle:deltaFrom="2" length="21266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jpPEHZUecaJv0A7KPqchGQGT5QDbiulvvNfIsXcOl7ADTTPGNFnaFj4TTU0HGeV+ZPuQxunZPPAxUYzTr9qXBA=="/>
-                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu3-1.delta" sparkle:deltaFrom="1" length="1771754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SvVBZa+5UUFMxCgfCWDQ82BoJy7e0xD6bCLPZV1rS4noLgj8I5P7TlK++Qowts2AHd84Pv/OqnKNfPQmZ6wiAA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Thu, 23 Jul 2026 19:30:04 +0200</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu-1.0.1.zip" length="15831451" type="application/octet-stream" sparkle:edSignature="Ft+FYA3DPKVVhqaXrC7TZfjrSAFi/b75754VV77x8e+wLuiaQtsMY31x0uq2bHnFlEJ8K3QXVj9Uh1e0NJG7CA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/atimael/kimitsu-releases/releases/latest/download/Kimitsu2-1.delta" sparkle:deltaFrom="1" length="1728802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gETKyVg9hNtoRWiELn2HoDOHqJ3arVnA++Nor58Vps+gtpz1A1l3TV75u5wr/UHQ5CecCRW5mpIeaM7LPkC9CQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
